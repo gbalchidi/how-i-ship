@@ -1,0 +1,12 @@
+# secrets and state snapshots: never committed
+*.p8
+*.pem
+*.mobileprovision
+.env
+.env.*
+offers_backup.json
+
+# macOS / python
+.DS_Store
+__pycache__/
+*.pyc
